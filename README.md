@@ -7,7 +7,7 @@ An AI-powered smart farming advisor built with **Python**, **Scikit-learn**, and
 - 🧪 Fertilizer suggestions per crop
 - 📅 Season/month-based farming calendar
 - 📄 Export results as PDF report
-- 🇬🇧 English + 🇧🇩 Bengali language support
+- 🇬🇧 English +  Bengali language support
 - 📊 Interactive charts (radar, gauge, bar)
 
 ## Tech Stack
